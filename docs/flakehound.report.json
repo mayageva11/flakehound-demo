@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-16T20:42:20.913Z",
+  "generatedAt": "2026-12-17T04:21:57.828Z",
   "summary": {
     "filesParsed": 89,
-    "testRuns": 1452,
+    "testRuns": 1454,
     "metadataSources": {
       "sidecar": 89,
       "dirname": 0,
@@ -17,7 +17,7 @@
       "flakinessScore": 1,
       "classification": "flaky",
       "confidence": "high",
-      "reason": "17 retry flip(s) within a single run; 1 pass↔fail transition(s) on the same commit",
+      "reason": "18 retry flip(s) within a single run; 1 pass↔fail transition(s) on the same commit",
       "history": [
         {
           "timestamp": "2026-07-05T10:00:00.000Z",
@@ -488,10 +488,10 @@
           "retryFlips": 0
         },
         {
-          "timestamp": "2026-12-16T20:41:43.000Z",
-          "commitSha": "138873baa657f399b8d03d9d3604b974fda4c310",
+          "timestamp": "2026-12-17T04:20:57.000Z",
+          "commitSha": "9e612c5021d897f636bdb36eb2b3482a07cc259b",
           "verdict": "pass",
-          "retryFlips": 0
+          "retryFlips": 1
         }
       ]
     },
@@ -970,8 +970,8 @@
           "retryFlips": 0
         },
         {
-          "timestamp": "2026-12-16T20:41:43.000Z",
-          "commitSha": "138873baa657f399b8d03d9d3604b974fda4c310",
+          "timestamp": "2026-12-17T04:20:57.000Z",
+          "commitSha": "9e612c5021d897f636bdb36eb2b3482a07cc259b",
           "verdict": "pass",
           "retryFlips": 0
         }
@@ -1429,8 +1429,8 @@
           "retryFlips": 0
         },
         {
-          "timestamp": "2026-12-16T20:41:43.000Z",
-          "commitSha": "138873baa657f399b8d03d9d3604b974fda4c310",
+          "timestamp": "2026-12-17T04:20:57.000Z",
+          "commitSha": "9e612c5021d897f636bdb36eb2b3482a07cc259b",
           "verdict": "fail",
           "retryFlips": 0
         }
@@ -1888,8 +1888,8 @@
           "retryFlips": 0
         },
         {
-          "timestamp": "2026-12-16T20:41:43.000Z",
-          "commitSha": "138873baa657f399b8d03d9d3604b974fda4c310",
+          "timestamp": "2026-12-17T04:20:57.000Z",
+          "commitSha": "9e612c5021d897f636bdb36eb2b3482a07cc259b",
           "verdict": "fail",
           "retryFlips": 0
         }
@@ -2347,8 +2347,8 @@
           "retryFlips": 0
         },
         {
-          "timestamp": "2026-12-16T20:41:43.000Z",
-          "commitSha": "138873baa657f399b8d03d9d3604b974fda4c310",
+          "timestamp": "2026-12-17T04:20:57.000Z",
+          "commitSha": "9e612c5021d897f636bdb36eb2b3482a07cc259b",
           "verdict": "fail",
           "retryFlips": 0
         }
@@ -2890,8 +2890,8 @@
           "retryFlips": 1
         },
         {
-          "timestamp": "2026-12-16T20:41:43.000Z",
-          "commitSha": "138873baa657f399b8d03d9d3604b974fda4c310",
+          "timestamp": "2026-12-17T04:20:57.000Z",
+          "commitSha": "9e612c5021d897f636bdb36eb2b3482a07cc259b",
           "verdict": "pass",
           "retryFlips": 1
         }
@@ -3432,8 +3432,8 @@
           "retryFlips": 0
         },
         {
-          "timestamp": "2026-12-16T20:41:43.000Z",
-          "commitSha": "138873baa657f399b8d03d9d3604b974fda4c310",
+          "timestamp": "2026-12-17T04:20:57.000Z",
+          "commitSha": "9e612c5021d897f636bdb36eb2b3482a07cc259b",
           "verdict": "pass",
           "retryFlips": 0
         }
@@ -3975,8 +3975,8 @@
           "retryFlips": 0
         },
         {
-          "timestamp": "2026-12-16T20:41:43.000Z",
-          "commitSha": "138873baa657f399b8d03d9d3604b974fda4c310",
+          "timestamp": "2026-12-17T04:20:57.000Z",
+          "commitSha": "9e612c5021d897f636bdb36eb2b3482a07cc259b",
           "verdict": "pass",
           "retryFlips": 0
         }
@@ -4519,8 +4519,8 @@
           "retryFlips": 0
         },
         {
-          "timestamp": "2026-12-16T20:41:43.000Z",
-          "commitSha": "138873baa657f399b8d03d9d3604b974fda4c310",
+          "timestamp": "2026-12-17T04:20:57.000Z",
+          "commitSha": "9e612c5021d897f636bdb36eb2b3482a07cc259b",
           "verdict": "fail",
           "retryFlips": 0
         }
@@ -4545,7 +4545,7 @@
         "shop.spec.ts > receipt"
       ],
       "firstSeen": "2026-07-02T10:00:00.000Z",
-      "lastSeen": "2026-12-16T20:41:43.000Z",
+      "lastSeen": "2026-12-17T04:20:57.000Z",
       "occurrences": 249
     },
     {
@@ -4565,8 +4565,8 @@
         "inventory.spec.ts > catalog"
       ],
       "firstSeen": "2026-07-05T10:00:00.000Z",
-      "lastSeen": "2026-10-29T12:08:32.000Z",
-      "occurrences": 33
+      "lastSeen": "2026-12-17T04:20:57.000Z",
+      "occurrences": 34
     },
     {
       "id": "e91151c1ac4f",
@@ -4577,7 +4577,7 @@
         "shipping.spec.ts > payment delivery estimate"
       ],
       "firstSeen": "2026-07-17T19:00:15.000Z",
-      "lastSeen": "2026-12-16T20:41:43.000Z",
+      "lastSeen": "2026-12-17T04:20:57.000Z",
       "occurrences": 675
     },
     {
@@ -4587,8 +4587,8 @@
         "shop.spec.ts > checkout"
       ],
       "firstSeen": "2026-07-03T10:00:00.000Z",
-      "lastSeen": "2026-12-16T20:41:43.000Z",
-      "occurrences": 55
+      "lastSeen": "2026-12-17T04:20:57.000Z",
+      "occurrences": 56
     }
   ],
   "gate": {
