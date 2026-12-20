@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-19T20:50:02.239Z",
+  "generatedAt": "2026-12-20T03:18:41.439Z",
   "summary": {
     "filesParsed": 89,
-    "testRuns": 1456,
+    "testRuns": 1454,
     "metadataSources": {
       "sidecar": 89,
       "dirname": 0,
@@ -488,8 +488,8 @@
           "retryFlips": 1
         },
         {
-          "timestamp": "2026-12-19T20:48:51.000Z",
-          "commitSha": "d1cdb02cae19f78af58ab388cb04b3edc5f2148e",
+          "timestamp": "2026-12-20T03:18:15.000Z",
+          "commitSha": "2a3befdf1d10314a962f6170219a88d13d860764",
           "verdict": "pass",
           "retryFlips": 1
         }
@@ -970,8 +970,8 @@
           "retryFlips": 0
         },
         {
-          "timestamp": "2026-12-19T20:48:51.000Z",
-          "commitSha": "d1cdb02cae19f78af58ab388cb04b3edc5f2148e",
+          "timestamp": "2026-12-20T03:18:15.000Z",
+          "commitSha": "2a3befdf1d10314a962f6170219a88d13d860764",
           "verdict": "pass",
           "retryFlips": 0
         }
@@ -1429,8 +1429,8 @@
           "retryFlips": 0
         },
         {
-          "timestamp": "2026-12-19T20:48:51.000Z",
-          "commitSha": "d1cdb02cae19f78af58ab388cb04b3edc5f2148e",
+          "timestamp": "2026-12-20T03:18:15.000Z",
+          "commitSha": "2a3befdf1d10314a962f6170219a88d13d860764",
           "verdict": "fail",
           "retryFlips": 0
         }
@@ -1888,8 +1888,8 @@
           "retryFlips": 0
         },
         {
-          "timestamp": "2026-12-19T20:48:51.000Z",
-          "commitSha": "d1cdb02cae19f78af58ab388cb04b3edc5f2148e",
+          "timestamp": "2026-12-20T03:18:15.000Z",
+          "commitSha": "2a3befdf1d10314a962f6170219a88d13d860764",
           "verdict": "fail",
           "retryFlips": 0
         }
@@ -2347,8 +2347,8 @@
           "retryFlips": 0
         },
         {
-          "timestamp": "2026-12-19T20:48:51.000Z",
-          "commitSha": "d1cdb02cae19f78af58ab388cb04b3edc5f2148e",
+          "timestamp": "2026-12-20T03:18:15.000Z",
+          "commitSha": "2a3befdf1d10314a962f6170219a88d13d860764",
           "verdict": "fail",
           "retryFlips": 0
         }
@@ -2890,9 +2890,9 @@
           "retryFlips": 0
         },
         {
-          "timestamp": "2026-12-19T20:48:51.000Z",
-          "commitSha": "d1cdb02cae19f78af58ab388cb04b3edc5f2148e",
-          "verdict": "fail",
+          "timestamp": "2026-12-20T03:18:15.000Z",
+          "commitSha": "2a3befdf1d10314a962f6170219a88d13d860764",
+          "verdict": "pass",
           "retryFlips": 0
         }
       ]
@@ -3432,8 +3432,8 @@
           "retryFlips": 0
         },
         {
-          "timestamp": "2026-12-19T20:48:51.000Z",
-          "commitSha": "d1cdb02cae19f78af58ab388cb04b3edc5f2148e",
+          "timestamp": "2026-12-20T03:18:15.000Z",
+          "commitSha": "2a3befdf1d10314a962f6170219a88d13d860764",
           "verdict": "pass",
           "retryFlips": 0
         }
@@ -3975,8 +3975,8 @@
           "retryFlips": 0
         },
         {
-          "timestamp": "2026-12-19T20:48:51.000Z",
-          "commitSha": "d1cdb02cae19f78af58ab388cb04b3edc5f2148e",
+          "timestamp": "2026-12-20T03:18:15.000Z",
+          "commitSha": "2a3befdf1d10314a962f6170219a88d13d860764",
           "verdict": "pass",
           "retryFlips": 0
         }
@@ -4519,8 +4519,8 @@
           "retryFlips": 0
         },
         {
-          "timestamp": "2026-12-19T20:48:51.000Z",
-          "commitSha": "d1cdb02cae19f78af58ab388cb04b3edc5f2148e",
+          "timestamp": "2026-12-20T03:18:15.000Z",
+          "commitSha": "2a3befdf1d10314a962f6170219a88d13d860764",
           "verdict": "fail",
           "retryFlips": 0
         }
@@ -4545,7 +4545,7 @@
         "shop.spec.ts > receipt"
       ],
       "firstSeen": "2026-07-02T10:00:00.000Z",
-      "lastSeen": "2026-12-19T20:48:51.000Z",
+      "lastSeen": "2026-12-20T03:18:15.000Z",
       "occurrences": 249
     },
     {
@@ -4565,7 +4565,7 @@
         "inventory.spec.ts > catalog"
       ],
       "firstSeen": "2026-07-05T10:00:00.000Z",
-      "lastSeen": "2026-12-19T20:48:51.000Z",
+      "lastSeen": "2026-12-20T03:18:15.000Z",
       "occurrences": 36
     },
     {
@@ -4577,7 +4577,7 @@
         "shipping.spec.ts > payment delivery estimate"
       ],
       "firstSeen": "2026-07-17T19:00:15.000Z",
-      "lastSeen": "2026-12-19T20:48:51.000Z",
+      "lastSeen": "2026-12-20T03:18:15.000Z",
       "occurrences": 675
     },
     {
@@ -4587,8 +4587,8 @@
         "shop.spec.ts > checkout"
       ],
       "firstSeen": "2026-07-03T10:00:00.000Z",
-      "lastSeen": "2026-12-19T20:48:51.000Z",
-      "occurrences": 57
+      "lastSeen": "2026-12-14T12:00:52.000Z",
+      "occurrences": 54
     }
   ],
   "gate": {
