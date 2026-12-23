@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-23T04:30:55.068Z",
+  "generatedAt": "2026-12-23T12:59:32.877Z",
   "summary": {
     "filesParsed": 89,
     "testRuns": 1453,
@@ -488,8 +488,8 @@
           "retryFlips": 1
         },
         {
-          "timestamp": "2026-12-23T04:30:29.000Z",
-          "commitSha": "68bafba5e9c85be19d46b4bee00c8626d98d70d4",
+          "timestamp": "2026-12-23T12:59:16.000Z",
+          "commitSha": "f45dd2bb7ebb2e1a07c3d584f683ba4efb610571",
           "verdict": "pass",
           "retryFlips": 0
         }
@@ -970,8 +970,8 @@
           "retryFlips": 0
         },
         {
-          "timestamp": "2026-12-23T04:30:29.000Z",
-          "commitSha": "68bafba5e9c85be19d46b4bee00c8626d98d70d4",
+          "timestamp": "2026-12-23T12:59:16.000Z",
+          "commitSha": "f45dd2bb7ebb2e1a07c3d584f683ba4efb610571",
           "verdict": "pass",
           "retryFlips": 0
         }
@@ -1429,8 +1429,8 @@
           "retryFlips": 0
         },
         {
-          "timestamp": "2026-12-23T04:30:29.000Z",
-          "commitSha": "68bafba5e9c85be19d46b4bee00c8626d98d70d4",
+          "timestamp": "2026-12-23T12:59:16.000Z",
+          "commitSha": "f45dd2bb7ebb2e1a07c3d584f683ba4efb610571",
           "verdict": "fail",
           "retryFlips": 0
         }
@@ -1888,8 +1888,8 @@
           "retryFlips": 0
         },
         {
-          "timestamp": "2026-12-23T04:30:29.000Z",
-          "commitSha": "68bafba5e9c85be19d46b4bee00c8626d98d70d4",
+          "timestamp": "2026-12-23T12:59:16.000Z",
+          "commitSha": "f45dd2bb7ebb2e1a07c3d584f683ba4efb610571",
           "verdict": "fail",
           "retryFlips": 0
         }
@@ -2347,8 +2347,8 @@
           "retryFlips": 0
         },
         {
-          "timestamp": "2026-12-23T04:30:29.000Z",
-          "commitSha": "68bafba5e9c85be19d46b4bee00c8626d98d70d4",
+          "timestamp": "2026-12-23T12:59:16.000Z",
+          "commitSha": "f45dd2bb7ebb2e1a07c3d584f683ba4efb610571",
           "verdict": "fail",
           "retryFlips": 0
         }
@@ -2890,8 +2890,8 @@
           "retryFlips": 0
         },
         {
-          "timestamp": "2026-12-23T04:30:29.000Z",
-          "commitSha": "68bafba5e9c85be19d46b4bee00c8626d98d70d4",
+          "timestamp": "2026-12-23T12:59:16.000Z",
+          "commitSha": "f45dd2bb7ebb2e1a07c3d584f683ba4efb610571",
           "verdict": "pass",
           "retryFlips": 0
         }
@@ -3432,8 +3432,8 @@
           "retryFlips": 0
         },
         {
-          "timestamp": "2026-12-23T04:30:29.000Z",
-          "commitSha": "68bafba5e9c85be19d46b4bee00c8626d98d70d4",
+          "timestamp": "2026-12-23T12:59:16.000Z",
+          "commitSha": "f45dd2bb7ebb2e1a07c3d584f683ba4efb610571",
           "verdict": "pass",
           "retryFlips": 0
         }
@@ -3975,8 +3975,8 @@
           "retryFlips": 0
         },
         {
-          "timestamp": "2026-12-23T04:30:29.000Z",
-          "commitSha": "68bafba5e9c85be19d46b4bee00c8626d98d70d4",
+          "timestamp": "2026-12-23T12:59:16.000Z",
+          "commitSha": "f45dd2bb7ebb2e1a07c3d584f683ba4efb610571",
           "verdict": "pass",
           "retryFlips": 0
         }
@@ -4519,8 +4519,8 @@
           "retryFlips": 0
         },
         {
-          "timestamp": "2026-12-23T04:30:29.000Z",
-          "commitSha": "68bafba5e9c85be19d46b4bee00c8626d98d70d4",
+          "timestamp": "2026-12-23T12:59:16.000Z",
+          "commitSha": "f45dd2bb7ebb2e1a07c3d584f683ba4efb610571",
           "verdict": "fail",
           "retryFlips": 0
         }
@@ -4545,7 +4545,7 @@
         "shop.spec.ts > receipt"
       ],
       "firstSeen": "2026-07-02T10:00:00.000Z",
-      "lastSeen": "2026-12-23T04:30:29.000Z",
+      "lastSeen": "2026-12-23T12:59:16.000Z",
       "occurrences": 249
     },
     {
@@ -4577,7 +4577,7 @@
         "shipping.spec.ts > payment delivery estimate"
       ],
       "firstSeen": "2026-07-17T19:00:15.000Z",
-      "lastSeen": "2026-12-23T04:30:29.000Z",
+      "lastSeen": "2026-12-23T12:59:16.000Z",
       "occurrences": 675
     },
     {
