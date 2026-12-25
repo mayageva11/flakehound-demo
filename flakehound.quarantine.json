@@ -24,6 +24,18 @@
         "number": 66,
         "url": "https://github.com/mayageva11/flakehound-demo/issues/66"
       }
+    },
+    {
+      "testId": "shop.spec.ts > payment",
+      "file": "tests/shop.spec.ts",
+      "quarantinedAt": "2026-12-25T04:17:36.234Z",
+      "flakinessScore": 0.7142857142857143,
+      "confidence": "high",
+      "clusterId": "1c30043e05a6",
+      "issue": {
+        "number": 67,
+        "url": "https://github.com/mayageva11/flakehound-demo/issues/67"
+      }
     }
   ]
 }
